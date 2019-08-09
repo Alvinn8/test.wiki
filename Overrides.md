@@ -25,7 +25,17 @@
 
 ```json
 {
-  "lessons" : [],
+  "lessons" : [
+    {
+      "date"     : [6, 12],
+      "lesson"   : [2, 2],
+      "overrides": {
+        "start"    : 730,
+        "note"     : "The lesson starts 15 minutes later today",
+        "material" : "Water bottle"
+      }
+    }
+  ],
   "days"    : [
     {
       "start"     : 600,
