@@ -6,10 +6,10 @@
                         **date[]:** The date the override is present. (This may not implemented yet (not sure))\
                                 **<index 0>:** The month of the date. 1 is January 12 is December (not 100% sure)\
                                 **<index 1>:** The date of the month\
-                        **lesson[]:**
+                        **lesson[]:**\
                                 **<index 0>:** he weekday this override will show. 0 is Monday 6 is Sunday\
                                 **<index 1>:** The lesson index, starting from 0\
-                        **overrides{}:** The lesson "properties" that are changed in the overridden lesson
+                        **overrides{}:** The lesson "properties" that are changed in the overridden lesson\
         **days[]:**\
                 **\<A day override\>:**\
                         **start:** The time the override will start\
