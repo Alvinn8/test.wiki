@@ -1,4 +1,6 @@
-# overrides
+# Overrides
+
+File name: `overrides.json`
 
 **root{}:**\
         **lessons[]:**\
