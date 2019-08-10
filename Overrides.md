@@ -27,7 +27,7 @@ File name: `overrides.json`
 
 ```json
 {
-    "lessons" : [
+    "lessons": [
         {
             "date"      : [6, 12],
             "lesson"    : [2, 2],
@@ -38,7 +38,7 @@ File name: `overrides.json`
             }
         }
     ],
-    "days"    : [
+    "days": [
         {
             "start"     : 600,
             "end"       : 660,
