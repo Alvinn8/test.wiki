@@ -29,7 +29,10 @@ File name: `overrides.json`
 {
     "lessons": [
         {
-            "date"      : [6, 12],
+            "date": {
+                "month": 6,
+                "date": 12
+            },
             "lesson"    : [2, 2],
             "overrides" : {
                 "start"    : 730,
